@@ -1,5 +1,33 @@
+media:
+  input: assets
+  output: /assets
+
 content:
-  - name: certificates-readme
-    label: Certificates README
+  - name: home
+    label: Home
     type: file
-    path: assets/certificates/README.md
+    path: index.html
+  - name: about
+    label: About
+    type: file
+    path: about/index.html
+  - name: research
+    label: Research
+    type: file
+    path: research/index.html
+  - name: teaching
+    label: Teaching
+    type: file
+    path: teaching/index.html
+  - name: projects
+    label: Innovative Projects
+    type: file
+    path: projects/index.html
+  - name: insights
+    label: Insights
+    type: file
+    path: insights/index.html
+  - name: contact
+    label: Contact
+    type: file
+    path: contact/index.html
